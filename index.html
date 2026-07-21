@@ -1,0 +1,330 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Expense Tracker application" />
+    <title>Expense Tracker</title>
+  </head>
+
+  <body>
+    <header class="app-header">
+      <!-- Link to main page with logo & sign -->
+      <a href="/" class="header-link">
+        <svg class="header-logo" aria-hidden="true"><!-- SVG logo --></svg>
+        <h1 class="header-title">Expense Tracker</h1>
+      </a>
+      <!-- Change theme button -->
+      <button type="button" class="theme-toggle" aria-label="Toggle theme">
+        <svg class="theme" aria-hidden="true"><!-- SVG icon --></svg>
+      </button>
+    </header>
+    <main class="app-main">
+      <aside class="app-sidebar">
+        <section class="balance">
+          <h2 class="balance-title">Current Balance</h2>
+
+          <p class="balance-current-value">
+            <!-- Filled dynamically via JavaScript -->
+          </p>
+
+          <div class="balance-content">
+            <!-- Filled dynamically via JavaScript -->
+          </div>
+        </section>
+      </aside>
+      <div class="app-content">
+        <div class="toolbar">
+          <div class="toolbar-actions">
+            <!-- New Transaction -->
+            <button class="new-transaction-button" type="button">
+              <svg class="new-transaction-icon" aria-hidden="true">
+                <!-- Add Icon --></svg
+              ><span class="new-transaction-text">New Transaction</span>
+            </button>
+            <!-- Search -->
+            <form class="form-search">
+              <!-- Search submit button-->
+              <button class="form-search-submit" type="submit">
+                <svg class="form-search-submit-icon" aria-hidden="true">
+                  <!-- Search Icon-->
+                </svg>
+              </button>
+              <!-- Visually-hidden label for accesibilyty-->
+              <label class="visually-hidden" for="inputSearch">
+                Search transaction
+              </label>
+              <!-- Search Input -->
+              <input
+                class="form-search-input"
+                id="inputSearch"
+                type="text"
+                placeholder="Search..."
+                name="search"
+              />
+            </form>
+          </div>
+          <div class="toolbar-controls">
+            <!-- Filter -->
+            <div class="filter-dropdown">
+              <!-- Button open dropdown menu via JS-->
+              <button
+                class="filter-button"
+                type="button"
+                aria-controls="filterMenu"
+                aria-expanded="false"
+              >
+                Filter
+              </button>
+              <form class="form-filter" id="filterMenu" hidden>
+                <fieldset class="form-filter-date">
+                  <legend class="form-filter-title">Date</legend>
+                  <input
+                    class="form-filter-input"
+                    type="radio"
+                    id="dateChoice0"
+                    name="date"
+                    value="all"
+                    checked
+                  />
+
+                  <label class="form-filter-label" for="dateChoice0">
+                    All
+                  </label>
+                  <input
+                    class="form-filter-input"
+                    type="radio"
+                    id="dateChoice1"
+                    name="date"
+                    value="today"
+                  />
+                  <label class="form-filter-label" for="dateChoice1">
+                    Today
+                  </label>
+
+                  <input
+                    class="form-filter-input"
+                    type="radio"
+                    id="dateChoice2"
+                    name="date"
+                    value="week"
+                  />
+                  <label class="form-filter-label" for="dateChoice2">
+                    This week
+                  </label>
+
+                  <input
+                    class="form-filter-input"
+                    type="radio"
+                    id="dateChoice3"
+                    name="date"
+                    value="month"
+                  />
+                  <label class="form-filter-label" for="dateChoice3">
+                    This month
+                  </label>
+                </fieldset>
+                <fieldset class="form-filter-category">
+                  <legend class="form-filter-title">Category</legend>
+                  <input
+                    class="form-filter-input"
+                    type="radio"
+                    id="categoryChoice0"
+                    name="category"
+                    value="all"
+                    checked
+                  />
+                  <label class="form-filter-label" for="categoryChoice0">
+                    All
+                  </label>
+
+                  <input
+                    class="form-filter-input"
+                    type="radio"
+                    id="categoryChoice1"
+                    name="category"
+                    value="food"
+                  />
+                  <label class="form-filter-label" for="categoryChoice1">
+                    Food
+                  </label>
+
+                  <input
+                    class="form-filter-input"
+                    type="radio"
+                    id="categoryChoice2"
+                    name="category"
+                    value="transport"
+                  />
+                  <label class="form-filter-label" for="categoryChoice2">
+                    Transport
+                  </label>
+
+                  <input
+                    class="form-filter-input"
+                    type="radio"
+                    id="categoryChoice3"
+                    name="category"
+                    value="shopping"
+                  />
+                  <label class="form-filter-label" for="categoryChoice3">
+                    Shopping
+                  </label>
+
+                  <input
+                    class="form-filter-input"
+                    type="radio"
+                    id="categoryChoice4"
+                    name="category"
+                    value="other"
+                  />
+                  <label class="form-filter-label" for="categoryChoice4">
+                    Other
+                  </label>
+                </fieldset>
+                <!-- Submit button for filter -->
+                <button class="form-filter-submit" type="submit">Apply</button>
+              </form>
+            </div>
+            <div class="sort-dropdown">
+              <!-- Sort -->
+              <button
+                class="sort-button"
+                type="button"
+                aria-controls="sortMenu"
+                aria-expanded="false"
+              >
+                Sort
+              </button>
+              <div class="sort-menu" id="sortMenu" hidden>
+                <button
+                  class="sort-menu-button"
+                  type="button"
+                  data-sort="newest"
+                >
+                  Newest first
+                </button>
+                <button
+                  class="sort-menu-button"
+                  type="button"
+                  data-sort="oldest"
+                >
+                  Oldest first
+                </button>
+                <button
+                  class="sort-menu-button"
+                  type="button"
+                  data-sort="highest"
+                >
+                  Highest amount
+                </button>
+                <button
+                  class="sort-menu-button"
+                  type="button"
+                  data-sort="lowest"
+                >
+                  Lowest amount
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <section class="transactions">
+          <h2 class="transactions-title">Transactions</h2>
+          <ul class="transaction-list">
+            <!-- Filled dynamically list of transactions via JavaScript -->
+          </ul>
+        </section>
+      </div>
+    </main>
+    <footer class="app-footer">
+      <a
+        class="footer-github"
+        href="https://github.com/..."
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        GitHub | v1.0.0 |
+      </a>
+      <p class="footer-text">Expense Tracker © 2026</p>
+    </footer>
+    <dialog class="app-pop-up" id="transactionDialog">
+      <form class="pop-up-form">
+        <fieldset class="transaction-form">
+          <legend class="transaction-form-title">Add transaction</legend>
+          <label class="transaction-form-label" for="descriptionTextarea"
+            >Description</label
+          >
+          <textarea
+            class="transaction-form-input transaction-form-textarea"
+            id="descriptionTextarea"
+            name="description"
+            placeholder="Describe your transaction"
+            rows="2"
+            maxlength="120"
+            autocomplete="off"
+            required
+          ></textarea>
+          <label class="transaction-form-label" for="amountInput"
+            >Value of your transaction</label
+          >
+          <input
+            class="transaction-form-input"
+            id="amountInput"
+            type="number"
+            name="amount"
+            placeholder="$0.00"
+            min="0.01"
+            step="0.01"
+            autocomplete="off"
+            required
+          />
+          <label class="transaction-form-label" for="typeSelect"
+            >Type of transaction</label
+          >
+          <select class="transaction-form-select" id="typeSelect" name="type">
+            <option class="transaction-form-option" value="expense" selected>
+              Expense
+            </option>
+            <option class="transaction-form-option" value="income">
+              Income
+            </option>
+          </select>
+          <label class="transaction-form-label" for="categorySelect"
+            >Transaction category</label
+          >
+          <select
+            class="transaction-form-select"
+            id="categorySelect"
+            name="category"
+          >
+            <option class="transaction-form-option" value="food">Food</option>
+            <option class="transaction-form-option" value="transport">
+              Transport
+            </option>
+            <option class="transaction-form-option" value="shopping">
+              Shopping
+            </option>
+            <option class="transaction-form-option" value="other" selected>
+              Other
+            </option>
+          </select>
+          <label class="transaction-form-label" for="dateInput"
+            >Transaction date</label
+          >
+          <input
+            class="transaction-form-input"
+            id="dateInput"
+            type="date"
+            name="date"
+            value=""
+            required
+          /><!--Value will be automatycly changed by JS on current date-->
+          <button class="transaction-form-submit" type="submit">
+            Save transaction
+          </button>
+        </fieldset>
+      </form>
+    </dialog>
+  </body>
+</html>
