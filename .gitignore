@@ -1,0 +1,8 @@
+# Secrets
+
+
+# macOS
+.DS_Store
+
+# VS Code
+Expense Tracker.code-workspace
