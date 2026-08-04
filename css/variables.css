@@ -1,0 +1,74 @@
+:root {
+  /* ===== Colors ===== */
+  /* Brand */
+  --color-primary: hsl(207 51% 45%);
+  --color-primary-hover: hsl(232 75% 31%);
+  /* Semantic */
+  --color-success: hsl(131 50% 50%);
+  --color-warning: hsl(43 100% 55%);
+  --color-danger: hsl(0 72% 51%);
+  /* Surface */
+  --color-surface: hsl(75 20% 96%);
+  --color-background: hsl(100 100% 99%);
+  --color-border: hsl(197, 45%, 76%);
+  /* Typography */
+  --color-text-primary: hsl(220 15% 20%);
+  --color-text-secondary: hsl(198 21% 88%);
+
+  /* ===== Typography ===== */
+  /* Font family */
+  --font-family: system-ui, sans-serif;
+  /* Font size */
+  --font-size-xs: 0.75rem; /* 12px */
+  --font-size-sm: 0.875rem; /* 14px */
+  --font-size-md: 1rem; /* 16px */
+  --font-size-lg: 1.25rem; /* 20px */
+  --font-size-xl: 1.5rem; /* 24px */
+  --font-size-2xl: 2rem; /* 32px */
+  /* Font weight */
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+  /* Line height */
+  --line-height-sm: 1.2;
+  --line-height-md: 1.5;
+  --line-height-lg: 1.75;
+  
+  /* ===== Spacing ===== */
+  --space-xs: 0.25rem; /* 4px */
+  --space-sm: 0.5rem; /* 8px */
+  --space-md: 1rem; /* 16px */
+  --space-lg: 1.5rem; /* 24px */
+  --space-xl: 2rem; /* 32px */
+  --space-2xl: 3rem; /* 48px */
+
+  /* ===== Border Radius ===== */
+  --radius-sm: 0.25rem;
+  --radius-md: 0.5rem;
+  --radius-lg: 0.75rem;
+  --radius-xl: 1rem;
+  --radius-round: 9999px;
+
+  /* ===== Shadows ===== */
+  --shadow-sm: 0 1px 3px hsla(220 40% 2% / 0.12);
+  --shadow-md: 0 4px 8px hsla(220 40% 2% / 0.16);
+  --shadow-lg: 0 8px 16px hsla(220 40% 2% / 0.2);
+
+  /* ===== Transitions ===== */
+  --transition-fast: 150ms ease;
+  --transition-normal: 250ms ease;
+  --transition-slow: 350ms ease;
+
+  /* ===== Breakpoints ===== */
+  /* Used in media queries */
+  --breakpoint-tablet: 768px;
+  --breakpoint-desktop: 1024px;
+  --breakpoint-wide: 1440px;
+}
+/* Dark theme */
+/*
+[data-theme="dark"] {
+
+}
+*/

@@ -1,22 +1,22 @@
 <!doctype html>
 <html lang="en">
-  <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="description" content="Expense Tracker application" />
     <title>Expense Tracker</title>
+    <link rel="stylesheet" type="text/css" href="./css/style.css"/>
   </head>
 
   <body>
     <header class="app-header">
       <!-- Link to main page with logo & sign -->
       <a href="/" class="header-link">
-        <svg class="header-logo" aria-hidden="true"><!-- SVG logo --></svg>
+        <img class="header-logo" src="./assets/icons/logo.svg" alt="Brand logo" aria-hidden="true">
         <h1 class="header-title">Expense Tracker</h1>
       </a>
       <!-- Change theme button -->
       <button type="button" class="theme-toggle" aria-label="Toggle theme">
-        <svg class="theme" aria-hidden="true"><!-- SVG icon --></svg>
+        <svg class="theme icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"/><!-- SVG icon --></svg>
       </button>
     </header>
     <main class="app-main">
@@ -38,17 +38,14 @@
           <div class="toolbar-actions">
             <!-- New Transaction -->
             <button class="new-transaction-button" type="button">
-              <svg class="new-transaction-icon" aria-hidden="true">
-                <!-- Add Icon --></svg
-              ><span class="new-transaction-text">New Transaction</span>
+              <svg class="new-transaction-icon icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M12 5v14"/><!-- Add Icon --></svg>
+              <span class="new-transaction-text">New Transaction</span>
             </button>
             <!-- Search -->
             <form class="form-search">
               <!-- Search submit button-->
               <button class="form-search-submit" type="submit">
-                <svg class="form-search-submit-icon" aria-hidden="true">
-                  <!-- Search Icon-->
-                </svg>
+                <svg class="form-search-submit-icon icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m21 21-4.34-4.34"/><circle cx="11" cy="11" r="8"/><!-- Search Icon--></svg>
               </button>
               <!-- Visually-hidden label for accesibilyty-->
               <label class="visually-hidden" for="inputSearch">
@@ -74,7 +71,8 @@
                 aria-controls="filterMenu"
                 aria-expanded="false"
               >
-                Filter
+                <svg class="filter-icon icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 20a1 1 0 0 0 .553.895l2 1A1 1 0 0 0 14 21v-7a2 2 0 0 1 .517-1.341L21.74 4.67A1 1 0 0 0 21 3H3a1 1 0 0 0-.742 1.67l7.225 7.989A2 2 0 0 1 10 14z"/></svg>
+                <span class="filter-text">Filter</span>
               </button>
               <form class="form-filter" id="filterMenu" hidden>
                 <fieldset class="form-filter-date">
@@ -194,7 +192,8 @@
                 aria-controls="sortMenu"
                 aria-expanded="false"
               >
-                Sort
+                <svg class="sort-icon icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 19h18"/><path d="M15 12H3"/><path d="M9 5H3"/><!-- Sort icon --></svg>
+                <span class="sort-text">Sort</span>
               </button>
               <div class="sort-menu" id="sortMenu" hidden>
                 <button
@@ -231,7 +230,7 @@
         </div>
         <section class="transactions">
           <h2 class="transactions-title">Transactions</h2>
-          <ul class="transaction-list">
+          <ul class="transactions-list">
             <!-- Filled dynamically list of transactions via JavaScript -->
           </ul>
         </section>
