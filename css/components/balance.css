@@ -1,0 +1,18 @@
+.balance {
+  background-color: var(--color-surface);
+  box-shadow: var(--shadow-md);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+}
+
+.balance-current-value {
+  color: var(--color-primary);
+}
+
+.expense {
+  color: var(--color-danger);
+}
+
+.income {
+  color: var(--color-success);
+}

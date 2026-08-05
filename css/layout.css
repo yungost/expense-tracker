@@ -34,11 +34,18 @@ body {
 }
 
 /* ===== Sidebar ===== */
-.balance {
+.app-sidebar {
   display: flex;
   flex-direction: column;
   padding: var(--space-md);
-  gap: var(--space-sm);
+}
+
+.balance {
+  display: flex;
+  flex-direction: column;
+  padding: var(--space-sm);
+  /* margin-inline: var(--space-sm);
+  margin-block: var(--space-sm); */
 }
 
 .balance-title {
@@ -48,13 +55,14 @@ body {
 }
 
 .balance-current-value {
-  font-size: var(--font-size-md);
+  font-size: var(--font-size-xl);
   font-weight: var(--font-weight-bold);
   text-align: center;
 }
 .balance-content {
   display: flex;
   justify-content: space-between;
+  gap: var(--space-md);
 }
 
 .balance-card {
@@ -63,7 +71,8 @@ body {
   display: flex;
   flex-direction: column;
   align-items: center;
-  font-size: var(--font-size-sm);
+  padding: var(--space-sm);
+  font-size: var(--font-size-md);
 }
 
 .balance-card-value {
@@ -75,7 +84,7 @@ body {
   display: flex;
   flex-direction: column;
   padding: var(--space-md);
-  gap: var(--space-sm);
+  gap: var(--space-md);
 }
 
 /* ===== Toolbar actions ===== */
@@ -85,20 +94,14 @@ body {
   gap: var(--space-md);
 }
 
-.new-transaction-button {
-  display: flex;
-  flex: 1;
-  align-items: center;
-  gap: var(--space-sm);
-  white-space: nowrap;
-  font-size: var(--font-size-sm);
-}
-
+.new-transaction-button,
 .form-search {
   display: flex;
   flex: 1;
   align-items: center;
+  padding: var(--space-xs);
   gap: var(--space-sm);
+  white-space: nowrap;
   font-size: var(--font-size-sm);
 }
 
@@ -114,7 +117,7 @@ body {
 
 .toolbar-controls {
   display: flex;
-  gap: var(--space-md);
+  gap: var(--space-xs);
 }
 
 .filter-dropdown,
@@ -126,7 +129,8 @@ body {
 .sort-button {
   display: flex;
   align-items: center;
-  justify-content: center;
+  justify-content: flex-start;
+  padding: var(--space-xs);
   gap: var(--space-sm);
   inline-size: 100%;
   font-size: var(--font-size-sm);

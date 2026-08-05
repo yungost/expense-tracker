@@ -1,0 +1,22 @@
+.app-header {
+  box-shadow: var(--shadow-md);
+}
+
+.header-logo {
+  transition: transform var(--transition-normal);
+}
+
+.header-title,
+.theme-toggle {
+  color: var(--color-primary);
+  transition: color var(--transition-normal);
+}
+
+.header-link:hover .header-logo {
+  transform: scale(1.08);
+}
+
+.header-link:hover .header-title,
+.theme-toggle:hover {
+  color: var(--color-primary-hover);
+}
