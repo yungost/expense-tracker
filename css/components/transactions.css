@@ -1,0 +1,41 @@
+.transaction-card {
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  box-shadow: var(--shadow-md);
+}
+
+/* Income */
+
+.transaction-income .transaction-amount {
+  color: var(--color-success);
+}
+
+/* Expense */
+
+.transaction-expense .transaction-amount {
+  color: var(--color-danger);
+}
+
+.transaction-button {
+  border: 1px solid var(--color-surface);
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  transition:
+    background-color var(--transition-normal),
+    color var(--transition-normal),
+    border-color var(--transition-normal),
+    transform var(--transition-fast);
+}
+
+.transaction-button:hover {
+  background-color: var(--color-primary);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  color: var(--color-text-secondary);
+  transform: scale(1.05);
+}
+
+.transaction-button:active {
+  transform: scale(0.95);
+}

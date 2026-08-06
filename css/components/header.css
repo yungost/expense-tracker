@@ -1,4 +1,5 @@
 .app-header {
+  background-color: var(--color-surface);
   box-shadow: var(--shadow-md);
 }
 

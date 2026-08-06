@@ -1,22 +1,42 @@
 <!doctype html>
 <html lang="en">
+  <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="description" content="Expense Tracker application" />
     <title>Expense Tracker</title>
-    <link rel="stylesheet" type="text/css" href="./css/style.css"/>
+    <link rel="stylesheet" type="text/css" href="./css/style.css" />
   </head>
 
   <body>
     <header class="app-header">
       <!-- Link to main page with logo & sign -->
       <a href="/" class="header-link">
-        <img class="header-logo" src="./assets/icons/logo.svg" alt="Brand logo" aria-hidden="true">
+        <img
+          class="header-logo"
+          src="./assets/icons/logo.svg"
+          alt="Brand logo"
+          aria-hidden="true"
+        />
         <h1 class="header-title">Expense Tracker</h1>
       </a>
       <!-- Change theme button -->
       <button type="button" class="theme-toggle" aria-label="Toggle theme">
-        <svg class="theme icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"/><!-- SVG icon --></svg>
+        <svg
+          class="theme icon"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          aria-hidden="true"
+        >
+          <path
+            d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"
+          />
+          <!-- SVG icon -->
+        </svg>
       </button>
     </header>
     <main class="app-main">
@@ -25,19 +45,11 @@
           <h2 class="balance-title">Current Balance</h2>
 
           <p class="balance-current-value">
-            <!-- Filled dynamically via JavaScript -->700
+            <!-- Filled dynamically via JavaScript -->
           </p>
 
           <div class="balance-content">
             <!-- Filled dynamically via JavaScript -->
-             <div class="balance-card">
-              <span class="balance-card-title">Expense</span>
-              <span class="balance-card-value expense">-300</span>
-             </div>
-             <div class="balance-card">
-              <span class="balance-card-title">Income</span>
-              <span class="balance-card-value income">1000</span>
-             </div>
           </div>
         </section>
       </aside>
@@ -46,14 +58,40 @@
           <div class="toolbar-actions">
             <!-- New Transaction -->
             <button class="new-transaction-button" type="button">
-              <svg class="new-transaction-icon icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M12 5v14"/><!-- Add Icon --></svg>
+              <svg
+                class="new-transaction-icon icon"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M5 12h14" />
+                <path d="M12 5v14" />
+                <!-- Add Icon -->
+              </svg>
               <span class="new-transaction-text">New Transaction</span>
             </button>
             <!-- Search -->
             <form class="form-search">
               <!-- Search submit button-->
               <button class="form-search-submit" type="submit">
-                <svg class="form-search-submit-icon icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m21 21-4.34-4.34"/><circle cx="11" cy="11" r="8"/><!-- Search Icon--></svg>
+                <svg
+                  class="form-search-submit-icon icon"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="m21 21-4.34-4.34" />
+                  <circle cx="11" cy="11" r="8" />
+                  <!-- Search Icon-->
+                </svg>
               </button>
               <!-- Visually-hidden label for accesibilyty-->
               <label class="visually-hidden" for="inputSearch">
@@ -79,114 +117,144 @@
                 aria-controls="filterMenu"
                 aria-expanded="false"
               >
-                <svg class="filter-icon icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 20a1 1 0 0 0 .553.895l2 1A1 1 0 0 0 14 21v-7a2 2 0 0 1 .517-1.341L21.74 4.67A1 1 0 0 0 21 3H3a1 1 0 0 0-.742 1.67l7.225 7.989A2 2 0 0 1 10 14z"/></svg>
+                <svg
+                  class="filter-icon icon"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M10 20a1 1 0 0 0 .553.895l2 1A1 1 0 0 0 14 21v-7a2 2 0 0 1 .517-1.341L21.74 4.67A1 1 0 0 0 21 3H3a1 1 0 0 0-.742 1.67l7.225 7.989A2 2 0 0 1 10 14z"
+                  />
+                </svg>
                 <span class="filter-text">Filter</span>
               </button>
               <form class="form-filter" id="filterMenu" hidden>
                 <fieldset class="form-filter-date">
                   <legend class="form-filter-title">Date</legend>
-                  <input
-                    class="form-filter-input"
-                    type="radio"
-                    id="dateChoice0"
-                    name="date"
-                    value="all"
-                    checked
-                  />
+                  <div class="form-filter-item">
+                    <label class="form-filter-label" for="dateChoice0">
+                      All
+                    </label>
+                    <input
+                      class="form-filter-input"
+                      type="radio"
+                      id="dateChoice0"
+                      name="date"
+                      value="all"
+                      checked
+                    />
+                  </div>
+                  <div class="form-filter-item">
+                    <label class="form-filter-label" for="dateChoice1">
+                      Today
+                    </label>
+                    <input
+                      class="form-filter-input"
+                      type="radio"
+                      id="dateChoice1"
+                      name="date"
+                      value="today"
+                    />
+                  </div>
+                  <div class="form-filter-item">
+                    <label class="form-filter-label" for="dateChoice2">
+                      This week
+                    </label>
+                    <input
+                      class="form-filter-input"
+                      type="radio"
+                      id="dateChoice2"
+                      name="date"
+                      value="week"
+                    />
+                  </div>
 
-                  <label class="form-filter-label" for="dateChoice0">
-                    All
-                  </label>
-                  <input
-                    class="form-filter-input"
-                    type="radio"
-                    id="dateChoice1"
-                    name="date"
-                    value="today"
-                  />
-                  <label class="form-filter-label" for="dateChoice1">
-                    Today
-                  </label>
-
-                  <input
-                    class="form-filter-input"
-                    type="radio"
-                    id="dateChoice2"
-                    name="date"
-                    value="week"
-                  />
-                  <label class="form-filter-label" for="dateChoice2">
-                    This week
-                  </label>
-
-                  <input
-                    class="form-filter-input"
-                    type="radio"
-                    id="dateChoice3"
-                    name="date"
-                    value="month"
-                  />
-                  <label class="form-filter-label" for="dateChoice3">
-                    This month
-                  </label>
+                  <div class="form-filter-item">
+                    <label class="form-filter-label" for="dateChoice3">
+                      This month
+                    </label>
+                    <input
+                      class="form-filter-input"
+                      type="radio"
+                      id="dateChoice3"
+                      name="date"
+                      value="month"
+                    />
+                  </div>
                 </fieldset>
                 <fieldset class="form-filter-category">
                   <legend class="form-filter-title">Category</legend>
-                  <input
-                    class="form-filter-input"
-                    type="radio"
-                    id="categoryChoice0"
-                    name="category"
-                    value="all"
-                    checked
-                  />
-                  <label class="form-filter-label" for="categoryChoice0">
-                    All
-                  </label>
 
-                  <input
-                    class="form-filter-input"
-                    type="radio"
-                    id="categoryChoice1"
-                    name="category"
-                    value="food"
-                  />
-                  <label class="form-filter-label" for="categoryChoice1">
-                    Food
-                  </label>
+                  <div class="form-filter-item">
+                    <label class="form-filter-label" for="categoryChoice0">
+                      All
+                    </label>
+                    <input
+                      class="form-filter-input"
+                      type="radio"
+                      id="categoryChoice0"
+                      name="category"
+                      value="all"
+                      checked
+                    />
+                  </div>
 
-                  <input
-                    class="form-filter-input"
-                    type="radio"
-                    id="categoryChoice2"
-                    name="category"
-                    value="transport"
-                  />
-                  <label class="form-filter-label" for="categoryChoice2">
-                    Transport
-                  </label>
+                  <div class="form-filter-item">
+                    <label class="form-filter-label" for="categoryChoice1">
+                      Food
+                    </label>
+                    <input
+                      class="form-filter-input"
+                      type="radio"
+                      id="categoryChoice1"
+                      name="category"
+                      value="food"
+                    />
+                  </div>
 
-                  <input
-                    class="form-filter-input"
-                    type="radio"
-                    id="categoryChoice3"
-                    name="category"
-                    value="shopping"
-                  />
-                  <label class="form-filter-label" for="categoryChoice3">
-                    Shopping
-                  </label>
+                  <div class="form-filter-item">
+                    <label class="form-filter-label" for="categoryChoice2">
+                      Transport
+                    </label>
+                    <input
+                      class="form-filter-input"
+                      type="radio"
+                      id="categoryChoice2"
+                      name="category"
+                      value="transport"
+                    />
+                  </div>
 
-                  <input
-                    class="form-filter-input"
-                    type="radio"
-                    id="categoryChoice4"
-                    name="category"
-                    value="other"
-                  />
-                  <label class="form-filter-label" for="categoryChoice4">
-                    Other
-                  </label>
+                  <div class="form-filter-item">
+                    <label class="form-filter-label" for="categoryChoice3">
+                      Shopping
+                    </label>
+                    <input
+                      class="form-filter-input"
+                      type="radio"
+                      id="categoryChoice3"
+                      name="category"
+                      value="shopping"
+                    />
+                  </div>
+
+                  <div class="form-filter-item">
+                    <label class="form-filter-label" for="categoryChoice4">
+                      Other
+                    </label>
+                    <input
+                      class="form-filter-input"
+                      type="radio"
+                      id="categoryChoice4"
+                      name="category"
+                      value="other"
+                    />
+                  </div>
                 </fieldset>
                 <!-- Submit button for filter -->
                 <button class="form-filter-submit" type="submit">Apply</button>
@@ -200,7 +268,21 @@
                 aria-controls="sortMenu"
                 aria-expanded="false"
               >
-                <svg class="sort-icon icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 19h18"/><path d="M15 12H3"/><path d="M9 5H3"/><!-- Sort icon --></svg>
+                <svg
+                  class="sort-icon icon"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M3 19h18" />
+                  <path d="M15 12H3" />
+                  <path d="M9 5H3" />
+                  <!-- Sort icon -->
+                </svg>
                 <span class="sort-text">Sort</span>
               </button>
               <div class="sort-menu" id="sortMenu" hidden>
@@ -239,7 +321,7 @@
         <section class="transactions">
           <h2 class="transactions-title">Transactions</h2>
           <ul class="transactions-list">
-            <!-- Filled dynamically list of transactions via JavaScript -->
+            <!-- Transactions rendered dynamically via JavaScript -->
           </ul>
         </section>
       </div>
@@ -255,8 +337,8 @@
       </a>
       <p class="footer-text">Expense Tracker © 2026</p>
     </footer>
-    <dialog class="app-pop-up" id="transactionDialog">
-      <form class="pop-up-form">
+    <dialog class="transaction-dialog" id="transactionDialog">
+      <form class="transaction-dialog-form">
         <fieldset class="transaction-form">
           <legend class="transaction-form-title">Add transaction</legend>
           <label class="transaction-form-label" for="descriptionTextarea"
@@ -272,9 +354,7 @@
             autocomplete="off"
             required
           ></textarea>
-          <label class="transaction-form-label" for="amountInput"
-            >Value of your transaction</label
-          >
+          <label class="transaction-form-label" for="amountInput">Amount</label>
           <input
             class="transaction-form-input"
             id="amountInput"
@@ -286,9 +366,7 @@
             autocomplete="off"
             required
           />
-          <label class="transaction-form-label" for="typeSelect"
-            >Type of transaction</label
-          >
+          <label class="transaction-form-label" for="typeSelect">Type</label>
           <select class="transaction-form-select" id="typeSelect" name="type">
             <option class="transaction-form-option" value="expense" selected>
               Expense
@@ -298,7 +376,7 @@
             </option>
           </select>
           <label class="transaction-form-label" for="categorySelect"
-            >Transaction category</label
+            >Category</label
           >
           <select
             class="transaction-form-select"
@@ -316,9 +394,7 @@
               Other
             </option>
           </select>
-          <label class="transaction-form-label" for="dateInput"
-            >Transaction date</label
-          >
+          <label class="transaction-form-label" for="dateInput">Date</label>
           <input
             class="transaction-form-input"
             id="dateInput"

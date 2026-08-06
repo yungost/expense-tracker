@@ -1,7 +1,9 @@
 .new-transaction-button,
 .form-search,
 .filter-button,
-.sort-button {
+.sort-button,
+.sort-menu-button,
+.form-filter-submit {
   background-color: var(--color-surface);
   border: 1px solid var(--color-border);
   border-radius: var(--radius-sm);
@@ -12,10 +14,22 @@
     color var(--transition-normal);
 }
 
+.form-filter-item {
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  transition:
+    background-color var(--transition-normal),
+    color var(--transition-normal);
+}
+
 .new-transaction-button:hover,
 .form-search:hover,
 .filter-button:hover,
-.sort-button:hover {
+.sort-button:hover,
+.form-filter-submit:hover,
+.sort-menu-button:hover {
   background-color: var(--color-primary);
   color: var(--color-text-secondary);
 }
@@ -29,4 +43,17 @@
 .form-search-input:focus {
   background-color: var(--color-surface);
   color: var(--color-text-primary);
+}
+
+.form-filter,
+.sort-menu {
+  background-color: var(--color-background);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  box-shadow: var(--shadow-md);
+}
+
+.form-filter-label,
+.form-filter-input {
+  cursor: pointer;
 }

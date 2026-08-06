@@ -1,0 +1,31 @@
+.transaction-dialog {
+  background-color: var(--color-background);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+}
+
+.transaction-dialog::backdrop {
+  background: rgb(0 0 0 / 0.5);
+}
+
+.transaction-form {
+  color: var(--color-text-primary);
+}
+
+.transaction-form-submit,
+.transaction-form-input,
+.transaction-form-select {
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  box-shadow: var(--shadow-md);
+  cursor: pointer;
+  transition:
+    background-color var(--transition-normal),
+    color var(--transition-normal);
+}
+
+.transaction-form-submit:hover {
+  background-color: var(--color-primary);
+  color: var(--color-text-secondary);
+}
