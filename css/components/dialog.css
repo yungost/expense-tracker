@@ -12,6 +12,15 @@
   color: var(--color-text-primary);
 }
 
+.transaction-form-close {
+  color: hsl(220 15% 60%);
+  transition: color var(--transition-normal);
+}
+
+.transaction-form-close:hover {
+  color: var(--color-text-primary);
+}
+
 .transaction-form-submit,
 .transaction-form-input,
 .transaction-form-select {

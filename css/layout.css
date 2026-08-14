@@ -138,7 +138,7 @@ body {
 
 .form-filter,
 .sort-menu {
-  /*display: flex;*/
+  display: flex;
   flex-direction: column;
   padding: var(--space-sm);
   gap: var(--space-md);
@@ -260,6 +260,12 @@ body {
   text-align: center;
   font-size: var(--font-size-lg);
   font-weight: var(--font-weight-bold);
+}
+
+.transaction-form-close {
+  position: absolute;
+  top: var(--space-xs);
+  right: var(--space-xs);
 }
 
 .transaction-form-label {
